@@ -52,8 +52,8 @@ modules:
     buildsystem: simple
     sources:
       - type: file
-        url: https://cdn-zcode.z.ai/zcode/electron/releases/4.1.2/linux-x64/ZCode-4.1.2-linux-x64.deb
-        sha256: 6499bd8d26ea87ca9372b3e68fd512f0fd51fd210e3eef979a60e5c9c55c9f34
+        url: https://cdn-zcode.z.ai/zcode/electron/releases/4.2.0/linux-x64/ZCode-4.2.0-linux-x64.deb
+        sha256: 789c58b5ab465ee3a088a27c49a0f0e9b1ee5bdf788610a2fb64547066d758da
         only-arches:
           - x86_64
         dest-filename: ZCode.deb
